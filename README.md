@@ -1,5 +1,43 @@
 # [AdminLTE - Bootstrap 5 Admin Dashboard](https://adminlte.io)
 
+---
+
+## 📁 Practice Project - Employee Directory Web App
+
+### Purpose
+
+This repository includes a **practice project** demonstrating the process of creating comprehensive software specifications, technical plans, and implementation tasks for an **Employee Directory Web App** built on AdminLTE. The project follows a structured workflow from requirements to actionable tasks.
+
+### Generated Documentation
+
+```
+docs/
+├── spec/
+│   └── employee-directroy-spec.md    # Complete specification with requirements
+├── plan/
+│   ├── architecture.md                # Architecture summary
+│   └── employee-directory-plan.md     # Technical plan (data model, API, UI, security)
+├── tasks/
+│   └── task-list.md                   # 20 implementation tasks with estimates
+└── csv/
+    └── tasks.csv                      # Rally-compatible CSV export
+```
+
+### Documentation Workflow
+
+**Spec → Plan → Tasks → CSV**
+
+1. **Specification**: Define requirements, features, user stories
+2. **Technical Plan**: Design architecture, data model, APIs, UI flows
+3. **Implementation Tasks**: Break down into actionable tasks with estimates
+4. **CSV Export**: Export to Rally-compatible format for project tracking
+
+See `docs/` folder for complete documentation.
+
+---
+
+# AdminLTE Framework
+
 [![npm version](https://img.shields.io/npm/v/admin-lte/latest.svg)](https://www.npmjs.com/package/admin-lte)
 [![Packagist](https://img.shields.io/packagist/v/almasaeed2010/adminlte.svg)](https://packagist.org/packages/almasaeed2010/adminlte)
 [![cdn version](https://data.jsdelivr.com/v1/package/npm/admin-lte/badge)](https://www.jsdelivr.com/package/npm/admin-lte)

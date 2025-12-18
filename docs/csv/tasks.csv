@@ -1,0 +1,11 @@
+Task ID,Name,Description,Priority,Estimate (Days),Type,Owner,State,Tags
+TASK-001,Project Setup & Infrastructure,Initialize project with AdminLTE framework configure package.json install dependencies (Bootstrap jQuery Chart.js),High,1,Task,,Defined,Setup Infrastructure
+TASK-002,Database Schema & Migrations,Create database schema for Users Employees Departments AuditLog Notifications tables with relationships and indexes,High,2,Task,,Defined,Database Backend
+TASK-003,User Authentication System,Implement JWT-based login logout password reset and token refresh endpoints with bcrypt password hashing,High,3,Story,,Defined,Authentication Security
+TASK-004,Role-Based Authorization Middleware,Create middleware for role checking (Admin HR Manager Department Manager Employee) and permission enforcement,High,2,Task,,Defined,Authorization Security
+TASK-006,Employee Profile CRUD API,Build REST endpoints for creating reading updating deleting employee profiles with validation,High,3,Story,,Defined,API Backend
+TASK-009,Employee Directory UI (Table & Card Views),Build AdminLTE-based directory page with DataTables integration pagination and card layout toggle,High,3,Story,,Defined,UI Frontend
+TASK-010,Global Search & Auto-complete,Implement search functionality across employee fields with real-time auto-complete suggestions,High,2,Story,,Defined,Search Frontend
+TASK-014,Analytics Dashboard,Create dashboard with Chart.js widgets for headcount new hires department distribution and trends,Medium,3,Story,,Defined,Dashboard Analytics
+TASK-019,Security Hardening & Testing,Implement CSRF protection rate limiting security headers (CSP HSTS) and conduct penetration testing,High,3,Task,,Defined,Security Testing
+TASK-020,Deployment & CI/CD Pipeline,Configure Docker containers Nginx reverse proxy CI/CD pipeline (GitHub Actions) and monitoring,High,3,Task,,Defined,DevOps Deployment
